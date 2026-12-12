@@ -18,17 +18,17 @@
   },
   "dependencies": {
     "@quasar/extras": "^1.16.4",
-    "axios": "^1.20.0",
-    "core-js": "^3.31.1",
-    "quasar": "^2.35.2",
+    "axios": "^1.22.0",
+    "core-js": "^3.51.0",
+    "quasar": "^2.36.0",
     "vue": "^3.5.47",
     "vue-router": "^4.0.12",
     "vuex": "^4.0.1"
   },
   "devDependencies": {
     "@quasar/app-webpack": "^3.15.1",
-    "@quasar/quasar-app-extension-testing-unit-jest": "^3.0.2",
-    "@vue/test-utils": "^2.4.6",
+    "@quasar/quasar-app-extension-testing-unit-jest": "^3.0.3",
+    "@vue/test-utils": "^2.6.0",
     "jest": "^29.7.0",
     "eslint-plugin-jest": "^28.6.0"
   },
